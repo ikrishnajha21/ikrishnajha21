@@ -630,6 +630,7 @@
 <rect x="1054" y="721" width="15" height="15" rx="3" fill="#5c1220"/>
 <rect x="1054" y="740" width="15" height="15" rx="3" fill="#5c1220"/>
 <rect x="1054" y="759" width="15" height="15" rx="3" fill="#d6102f"/>
+<rect x="1054" y="778" width="15" height="15" rx="3" fill="#2a0d12"/>
 <text x="932" y="861" text-anchor="end" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="12" fill="#8f6a70">less</text>
 <rect x="942" y="849" width="15" height="15" rx="3" fill="#2a0d12"/>
 <rect x="961" y="849" width="15" height="15" rx="3" fill="#5c1220"/>
