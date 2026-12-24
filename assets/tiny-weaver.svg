@@ -208,28 +208,28 @@
 <text x="386" y="224" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="30" font-weight="700" fill="#14080b">eng student</text>
 
 <text x="744" y="86" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="15" font-weight="700" letter-spacing="2" fill="#ff3355">LATEST BUILDS</text>
-<rect x="744" y="111" width="12" height="12" fill="#f1e05a"/>
-<text x="768" y="124" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="18" font-weight="700" fill="#f6eaec">portfolio</text>
-<text x="768" y="144" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="13" fill="#b08a90">JavaScript · pushed 17 days ago</text>
-<rect x="744" y="163" width="12" height="12" fill="#4f7fb0"/>
-<text x="768" y="176" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="18" font-weight="700" fill="#f6eaec">chaos_control</text>
-<text x="768" y="196" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="13" fill="#b08a90">GDScript · pushed 57 days ago</text>
-<rect x="744" y="215" width="12" height="12" fill="#3572a5"/>
-<text x="768" y="228" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="18" font-weight="700" fill="#f6eaec">chatbot</text>
-<text x="768" y="248" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="13" fill="#b08a90">Python · pushed 2 months ago</text>
+<rect x="744" y="111" width="12" height="12" fill="#3178c6"/>
+<text x="768" y="124" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="18" font-weight="700" fill="#f6eaec">yaatri</text>
+<text x="768" y="144" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="13" fill="#b08a90">TypeScript · pushed today</text>
+<rect x="744" y="163" width="12" height="12" fill="#f1e05a"/>
+<text x="768" y="176" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="18" font-weight="700" fill="#f6eaec">portfolio</text>
+<text x="768" y="196" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="13" fill="#b08a90">JavaScript · pushed 17 days ago</text>
+<rect x="744" y="215" width="12" height="12" fill="#4f7fb0"/>
+<text x="768" y="228" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="18" font-weight="700" fill="#f6eaec">chaos_control</text>
+<text x="768" y="248" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="13" fill="#b08a90">GDScript · pushed 57 days ago</text>
 <text x="744" y="288" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="15" font-weight="700" letter-spacing="2" fill="#ff3355">TOP LANGUAGES</text>
-<rect x="744" y="302" width="127" height="12" fill="#f1e05a"/>
-<rect x="874" y="302" width="127" height="12" fill="#e34c26"/>
-<rect x="1004" y="302" width="40" height="12" fill="#4f7fb0"/>
-<rect x="1047" y="302" width="40" height="12" fill="#3572a5"/>
+<rect x="744" y="302" width="112" height="12" fill="#f1e05a"/>
+<rect x="859" y="302" width="112" height="12" fill="#e34c26"/>
+<rect x="974" y="302" width="35" height="12" fill="#3178c6"/>
+<rect x="1012" y="302" width="35" height="12" fill="#4f7fb0"/>
 <rect x="744" y="329" width="9" height="9" fill="#f1e05a"/>
-<text x="759" y="338" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="13" fill="#b08a90">JavaScript 38%</text>
+<text x="759" y="338" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="13" fill="#b08a90">JavaScript 33%</text>
 <rect x="919" y="329" width="9" height="9" fill="#e34c26"/>
-<text x="934" y="338" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="13" fill="#b08a90">HTML 38%</text>
-<rect x="744" y="349" width="9" height="9" fill="#4f7fb0"/>
-<text x="759" y="358" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="13" fill="#b08a90">GDScript 12%</text>
-<rect x="919" y="349" width="9" height="9" fill="#3572a5"/>
-<text x="934" y="358" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="13" fill="#b08a90">Python 12%</text>
+<text x="934" y="338" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="13" fill="#b08a90">HTML 33%</text>
+<rect x="744" y="349" width="9" height="9" fill="#3178c6"/>
+<text x="759" y="358" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="13" fill="#b08a90">TypeScript 11%</text>
+<rect x="919" y="349" width="9" height="9" fill="#4f7fb0"/>
+<text x="934" y="358" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="13" fill="#b08a90">GDScript 11%</text>
 <rect x="40" y="396" width="1060" height="212" rx="16" fill="#12070a" stroke="#3a0f16" stroke-width="2"/>
 <rect x="40" y="412" width="5" height="180" fill="#e11d3f"/>
 <g transform="translate(70,418)"><polygon points="7,0 14,7 7,14 0,7" fill="#ff3355"/>
@@ -248,7 +248,7 @@
 <rect x="40" y="630" width="1060" height="258" rx="16" fill="#12070a" stroke="#3a0f16" stroke-width="2"/>
 <g transform="translate(70,652)"><polygon points="7,0 14,7 7,14 0,7" fill="#ff3355"/>
 <text x="26" y="12" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="14" font-weight="700" letter-spacing="4" fill="#ff3355">CONTRIBUTIONS</text></g>
-<text x="1072" y="664" text-anchor="end" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="14" fill="#b08a90">527 in the last year</text>
+<text x="1072" y="664" text-anchor="end" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="14" fill="#b08a90">537 in the last year</text>
 <text x="66" y="692" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="12" fill="#8f6a70">Dec</text>
 <text x="104" y="692" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="12" fill="#8f6a70">Jan</text>
 <text x="180" y="692" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="12" fill="#8f6a70">Feb</text>
@@ -630,7 +630,7 @@
 <rect x="1054" y="721" width="15" height="15" rx="3" fill="#5c1220"/>
 <rect x="1054" y="740" width="15" height="15" rx="3" fill="#5c1220"/>
 <rect x="1054" y="759" width="15" height="15" rx="3" fill="#d6102f"/>
-<rect x="1054" y="778" width="15" height="15" rx="3" fill="#2a0d12"/>
+<rect x="1054" y="778" width="15" height="15" rx="3" fill="#9b1a2e"/>
 <text x="932" y="861" text-anchor="end" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="12" fill="#8f6a70">less</text>
 <rect x="942" y="849" width="15" height="15" rx="3" fill="#2a0d12"/>
 <rect x="961" y="849" width="15" height="15" rx="3" fill="#5c1220"/>
